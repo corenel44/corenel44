@@ -6,6 +6,7 @@
 
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@corenel44)
 [![YouTube](https://img.shields.io/badge/YouTube-000000?style=flat-square&logo=youtube&logoColor=ff3366)](https://www.youtube.com/@core-nel)
+[![Discord](https://img.shields.io/badge/Discord-RU-000000?style=flat-square&logo=discord&logoColor=5865F2&labelColor=000000&color=1f1f24)](https://discord.gg/sXgtYp87q)
 
 </div>
 
@@ -13,6 +14,7 @@
 
 ### What I'm working on
 * **[Overpressure](https://github.com/corenel44/Overpressure)** - hardcore tModLoader mod with custom difficulty tiers, reworked boss AI, and custom sprites.
+* **[The Kernel](https://discord.gg/sXgtYp87q)** - Russian-speaking Discord hub about hardware, software, gadgets, and modding/tinkering.
 * Hardware & firmware mods
 
 ### Stack
