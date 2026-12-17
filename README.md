@@ -1,16 +1,29 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**corenel44/corenel44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# corenel44
 
-Here are some ideas to get you started:
+**C# / tModLoader modder · hardware tinkering**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@corenel44)
+[![YouTube](https://img.shields.io/badge/YouTube-000000?style=flat-square&logo=youtube&logoColor=ff3366)](https://www.youtube.com/@core-nel)
+
+</div>
+
+---
+
+### What I'm working on
+* **[Overpressure](https://github.com/corenel44/Overpressure)** - hardcore tModLoader mod with custom difficulty tiers, reworked boss AI, and custom sprites.
+* Hardware & firmware mods
+
+### Stack
+![C#](https://img.shields.io/badge/C%23-18181b?style=flat-square&logo=csharp&logoColor=a855f7)
+![tModLoader](https://img.shields.io/badge/tModLoader-18181b?style=flat-square&logo=steam&logoColor=e4e4e7)
+![VS Code](https://img.shields.io/badge/VS%20Code-18181b?style=flat-square&logo=visualstudiocode&logoColor=38bdf8)
+![Figma](https://img.shields.io/badge/Figma-18181b?style=flat-square&logo=figma&logoColor=f472b6)
+![Paint.NET](https://img.shields.io/badge/Paint.NET-18181b?style=flat-square&logo=microsoftpaint&logoColor=e4e4e7)
+
+### Stats
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=corenel44&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f472b6&icon_color=f472b6&text_color=c9d1d9" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=corenel44&layout=compact&hide_border=true&bg_color=0d1117&title_color=f472b6&text_color=c9d1d9" />
+</div>
