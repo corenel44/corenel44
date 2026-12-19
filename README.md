@@ -14,6 +14,7 @@
 
 ### What I'm working on
 * **[Overpressure](https://github.com/corenel44/Overpressure)** - hardcore tModLoader mod with custom difficulty tiers, reworked boss AI, and custom sprites.
+* **[Custom Spawn Control](https://github.com/corenel44/Custom-Spawn-Control)** - lightweight multiplayer-friendly tModLoader mod that gives you full control over Spawn Rate.
 * **[The Kernel](https://discord.gg/sXgtYp87q)** - Russian-speaking Discord hub about hardware, software, gadgets, and modding/tinkering.
 * Hardware & firmware mods
 
